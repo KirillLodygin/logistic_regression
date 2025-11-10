@@ -1,0 +1,6 @@
+Table,Original_Nulls,Cleaned_Nulls,Reduction,Reduction_Pct
+data_temp,3427,0,3427,100.0
+data_bulk,6591,0,6591,100.0
+data_wire,2028,0,2028,100.0
+data_bulk_time,6591,0,6591,100.0
+data_wire_time,2028,0,2028,100.0

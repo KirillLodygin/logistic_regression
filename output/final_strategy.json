@@ -1,0 +1,44 @@
+{
+  "target_definition": {
+    "approach": "last_temperature_per_key",
+    "exclude_keys_with_null_target": true,
+    "expected_final_dataset_size": "~2500-3000 партий"
+  },
+  "feature_selection": {
+    "heating_features": [
+      "ActivePower",
+      "ReactivePower",
+      "heating_duration",
+      "total_energy"
+    ],
+    "gas_features": [
+      "gas_volume"
+    ],
+    "bulk_materials": [
+      "Bulk14",
+      "Bulk12",
+      "Bulk15",
+      "Bulk3",
+      "Bulk4"
+    ],
+    "wire_materials": [
+      "Wire1",
+      "Wire2"
+    ],
+    "temporal_features": [
+      "time_since_start",
+      "measurement_sequence"
+    ]
+  },
+  "data_quality_strategy": {
+    "temperature_handling": "use_only_complete_sequences_or_interpolate",
+    "material_handling": "zero_fill_for_missing_materials",
+    "key_selection": "only_keys_with_temp_arc_gas_data",
+    "expected_coverage": "3214 партий с полными данными"
+  },
+  "aggregation_approach": {
+    "time_based": "aggregate_all_events_before_final_temperature",
+    "material_aggregation": "sum_volumes_per_material_type",
+    "heating_aggregation": "total_energy_and_duration"
+  }
+}

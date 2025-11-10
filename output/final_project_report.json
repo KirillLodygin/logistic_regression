@@ -1,0 +1,40 @@
+{
+  "project": "Прогнозирование температуры стали",
+  "best_model": "Ridge (alpha=0.001)",
+  "final_metrics": {
+    "MAE": 3.535834665849416,
+    "RMSE": 10.40481806270609,
+    "MAPE": 0.22176496402516438,
+    "R2": 0.6845323917897168
+  },
+  "feature_count": 21,
+  "feature_names": [
+    "total_heating_time",
+    "total_active_energy",
+    "total_reactive_energy",
+    "avg_active_power",
+    "max_active_power",
+    "heating_sessions_count",
+    "total_Bulk1",
+    "total_Bulk3",
+    "total_Bulk12",
+    "total_Bulk14",
+    "total_Bulk15",
+    "total_Wire1",
+    "total_Wire2",
+    "total_gas",
+    "process_duration_minutes",
+    "temperature_measurements_count",
+    "initial_temperature",
+    "max_temperature",
+    "min_temperature",
+    "temperature_range",
+    "avg_temperature_rise_rate"
+  ],
+  "dataset_size": {
+    "train": 2056,
+    "valid": 515,
+    "test": 643
+  },
+  "training_date": "2025-11-10 14:02:16"
+}

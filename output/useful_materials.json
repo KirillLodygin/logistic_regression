@@ -1,0 +1,13 @@
+{
+  "bulk": [
+    "Bulk1",
+    "Bulk3",
+    "Bulk12",
+    "Bulk14",
+    "Bulk15"
+  ],
+  "wire": [
+    "Wire1",
+    "Wire2"
+  ]
+}
